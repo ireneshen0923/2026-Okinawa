@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>沖繩 秋之旅 11/20–24</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFCF6;--ink:#3E3A39;--co:#F2A497;--ye:#F6D27A;--wa:#A8D3E6;--gr:#B9DAA5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Huninn","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.8;font-size:18px}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;background:var(--bg);border-bottom:3px solid var(--ink);padding:env(safe-area-inset-top,0px) 10px 0;display:flex;gap:6px;overflow-x:auto;align-items:center}
+nav a{white-space:nowrap;color:var(--ink);text-decoration:none;border:3px solid var(--ink);border-radius:999px;padding:2px 14px;margin:8px 0;font-size:16px}
+nav a:nth-of-type(4n+1){background:var(--co)}nav a:nth-of-type(4n+2){background:var(--ye)}nav a:nth-of-type(4n+3){background:var(--wa)}nav a:nth-of-type(4n){background:var(--gr)}
+main{max-width:720px;margin:0 auto;padding:calc(64px + env(safe-area-inset-top,0px)) 16px 48px}
+section{margin-top:38px}
+h2{font-size:24px;margin:0 0 14px;display:inline-block;background:var(--ye);border:3px solid var(--ink);border-radius:999px;padding:0 18px}
+h3{font-size:20px;margin:18px 0 6px}
+.card{background:var(--bg);border:3px solid var(--ink);border-radius:24px;padding:16px;margin-bottom:14px}
+.hero{padding:0;overflow:hidden;background:var(--wa)}
+.hero svg{display:block;width:100%;height:auto}
+.hero .tx{padding:16px;background:var(--bg);border-top:3px solid var(--ink)}
+h1{margin:2px 0;font-size:34px;line-height:1.25}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.chip,.badge{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:0 14px;font-size:16px}
+.cd{display:flex;gap:8px;margin-top:14px}
+.cd div{flex:1;text-align:center;border:3px solid var(--ink);border-radius:18px;background:var(--co);padding:4px 0;line-height:1.2}
+.cd div:nth-child(2){background:var(--ye)}.cd div:nth-child(3){background:var(--wa)}.cd div:nth-child(4){background:var(--gr)}
+.cd b{display:block;font-size:26px}.cd span{font-size:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:10px 0}
+.big{font-size:30px;line-height:1}.row small{display:block;font-size:15px}
+.mid{flex:1;text-align:center;font-size:15px;border-bottom:3px dotted var(--ink);position:relative}
+.mid:after{content:"✈";position:absolute;right:42%;top:-16px;background:var(--bg);animation:fly 3s ease-in-out infinite}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px}
+.tab{flex:1 0 auto;min-width:70px;border:3px solid var(--ink);border-radius:20px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px;padding:4px 8px;cursor:pointer;line-height:1.35;text-align:center}
+.tab b{display:block;font-size:16px}
+.tab[aria-selected=true]{background:var(--co);transform:translateY(-2px)}
+.dayhead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.dayhead h3{margin:0;font-size:24px}
+.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+.tl{list-style:none;margin:14px 0 0;padding:0 0 0 22px;border-left:3px dashed var(--ink)}
+.tl li{position:relative;margin-bottom:18px;padding-left:10px}
+.tl li:before{content:"";position:absolute;left:-33px;top:8px;width:16px;height:16px;border-radius:50%;border:3px solid var(--ink);background:var(--ye)}
+.tl li.must:before{background:var(--co)}
+.time{font-size:17px;display:block;font-weight:bold}
+.tag{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:0 10px;font-size:14px;margin-right:4px;vertical-align:1px;line-height:1.6}
+.t-步行{background:var(--gr)}.t-計程車{background:var(--ye)}.t-自駕{background:var(--co)}.t-高速{background:var(--wa)}.t-單車{background:var(--gr)}.t-飛機{background:var(--wa)}.t-美食{background:var(--ye)}
+.must-b{display:inline-block;background:var(--co);border:2px solid var(--ink);border-radius:8px;padding:0 8px;font-size:14px;transform:rotate(-4deg);margin-left:4px}
+.tip{display:block;font-size:16px;margin-top:2px;padding:2px 10px;border-left:4px solid var(--wa);background:#F3F9FC;border-radius:0 10px 10px 0}
+.note{background:#FFF3D1;border:3px solid var(--ink);border-radius:18px;padding:8px 12px;font-size:16px;margin-top:10px}
+.kv{font-size:16px;margin-top:8px}.kv b{background:var(--wa);border:2px solid var(--ink);border-radius:8px;padding:0 6px;margin-right:6px}
+.fh{margin:22px 0 8px;font-size:20px}
+.flow{display:flex;flex-direction:column;align-items:center}
+.fn{width:100%;max-width:340px;text-align:center;border:3px solid var(--ink);border-radius:20px;padding:6px 12px;font-size:17px}
+.fa{padding:2px 0;font-size:16px}
+ol,ul.l{margin:6px 0;padding-left:22px}li{margin-bottom:6px}
+.tk{border:3px solid var(--ink);border-radius:20px;padding:8px 12px;margin:8px 0;background:var(--bg)}
+.tk b.d{display:inline-block;background:var(--co);border:2px solid var(--ink);border-radius:999px;padding:0 10px;font-size:15px;margin-right:6px}
+.todo label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer}
+.todo input{appearance:none;width:28px;height:28px;border:3px solid var(--ink);border-radius:8px;background:var(--bg);flex:none;margin:2px 0 0;cursor:pointer}
+.todo input:checked{background:var(--gr)}
+.todo input:checked:after{content:"✓";display:block;text-align:center;line-height:22px;font-size:19px}
+.todo input:checked+span{text-decoration:line-through;opacity:.55}
+.prog{height:16px;border:3px solid var(--ink);border-radius:999px;overflow:hidden;margin:6px 0 8px}.prog i{display:block;height:100%;width:0;background:var(--co);transition:width .4s}
+.n{display:inline-block;width:32px;height:32px;line-height:26px;text-align:center;border:3px solid var(--ink);border-radius:50%;margin-right:6px}
+a.map{display:inline-block;margin-top:8px;border:3px solid var(--ink);border-radius:999px;padding:0 14px;background:var(--wa);color:var(--ink);text-decoration:none;font-size:16px}
+.fr{display:flex;justify-content:space-between;padding:4px 0;gap:10px}
+footer{text-align:center;font-size:15px;margin-top:40px}
+.fl1{animation:float 5s ease-in-out infinite}.fl2{animation:float 7s ease-in-out -2s infinite}
+.sun{animation:spin 30s linear infinite;transform-origin:70px 62px}
+.wave{animation:wave 4s ease-in-out infinite}
+.plane{animation:plane 12s linear infinite}
+.car{animation:car 8s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wave{50%{transform:translateX(10px)}}
+@keyframes plane{from{transform:translate(-80px,10px)}to{transform:translate(420px,-20px)}}
+@keyframes car{50%{transform:translateX(70px)}}
+@keyframes fly{50%{transform:translateY(-3px)}}
+@keyframes pop{0%{transform:scale(.9) translateY(14px);opacity:0}60%{transform:scale(1.03)}100%{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav><a href="#top">首頁</a><a href="#flight">航班</a><a href="#plan">行程</a><a href="#book">預約</a><a href="#todo">待辦</a><a href="#stay">住宿</a><a href="#cost">費用</a></nav>
+<main id="top">
+<div class="card hero">
+<svg viewBox="0 0 400 250" role="img" aria-label="沖繩插圖：太陽、飛機、古宇利大橋與小汽車">
+<rect width="400" height="250" fill="#A8D3E6"/>
+<g class="sun"><circle cx="70" cy="62" r="26" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/><g stroke="#3E3A39" stroke-width="3" stroke-linecap="round"><path d="M70 22v8M70 94v8M30 62h8M102 62h8M42 34l6 6M92 84l6 6M98 34l-6 6M48 84l-6 6"/></g></g>
+<g class="fl1"><path d="M250 60a14 14 0 0 1 14-14 18 18 0 0 1 34 4 12 12 0 0 1 2 24h-48a12 12 0 0 1-2-14z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/></g>
+<g class="fl2"><path d="M140 100a10 10 0 0 1 10-10 13 13 0 0 1 25 3 9 9 0 0 1 1 17h-35a9 9 0 0 1-1-10z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/></g>
+<g class="plane"><path d="M0 30h30l8-6h6l-4 8 12 2-12 4 4 8h-6l-8-6H0z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/></g>
+<rect y="150" width="400" height="100" fill="#8CC2DA"/>
+<g class="wave" fill="none" stroke="#FFFCF6" stroke-width="3" stroke-linecap="round"><path d="M20 180q10-8 20 0t20 0M250 170q10-8 20 0t20 0M300 220q10-8 20 0t20 0M60 225q10-8 20 0t20 0"/></g>
+<path d="M300 152c10-40 60-40 100-10v20h-100z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+<path d="M0 170c40-30 80-30 110-6l10 6z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
+<path d="M356 120v32" stroke="#3E3A39" stroke-width="3"/><path d="M356 120q-18-4-24 8M356 120q14-8 26 2M356 120q-6-14-20-12" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+<path d="M0 158q100-26 300 0" fill="none" stroke="#3E3A39" stroke-width="3"/>
+<g class="car"><rect x="130" y="128" width="46" height="18" rx="8" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/><path d="M140 128l6-12h18l8 12" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><circle cx="142" cy="148" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/><circle cx="166" cy="148" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/></g>
+<g class="fl2"><circle cx="40" cy="205" r="9" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/><circle cx="40" cy="205" r="3" fill="#F6D27A"/></g>
+</svg>
+<div class="tx">
+<div style="font-size:13px;letter-spacing:.15em">OKINAWA · MAIN ISLAND</div>
+<h1>🌺 沖繩 秋之旅</h1>
+<div>2026.11.20（五）– 11.24（二）　租車自駕，海景慢慢玩</div>
+<p style="margin:8px 0 0">從那霸出發，一路北上到名護、古宇利島，再回到北谷。三間海景住宿、一座美麗海水族館，加上每晚不同風格的夕陽。</p>
+<div class="chips"><span class="chip" style="background:var(--co)">5 天 4 夜</span><span class="chip" style="background:var(--ye)">長榮 BR 直飛</span><span class="chip" style="background:var(--wa)">租車自駕</span><span class="chip" style="background:var(--gr)">22–25°C</span></div>
+<div class="cd" id="cd" aria-live="polite"></div>
+<p id="cdmsg" style="margin:10px 0 0"></p>
+</div></div>
+
+<section id="flight"><h2>✈️ 航班</h2>
+<div class="card"><span class="badge" style="background:var(--wa)">去程 BR 186 · 11/20（五）</span>
+<div class="row"><div><span class="big">16:50</span><small>桃園 TPE</small></div><div class="mid">1小時20分</div><div style="text-align:right"><span class="big">19:10</span><small>那霸 OKA</small></div></div></div>
+<div class="card"><span class="badge" style="background:var(--co)">回程 BR 185 · 11/24（二）</span>
+<div class="row"><div><span class="big">20:10</span><small>那霸 OKA</small></div><div class="mid">1小時45分</div><div style="text-align:right"><span class="big">20:55</span><small>桃園 TPE</small></div></div></div>
+<span class="badge" style="background:var(--ye)">💰 機票 TWD 21,937／兩人來回</span></section>
+
+<section id="plan"><h2>🗓️ 每日行程</h2>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="card" id="day"></div></section>
+
+<section id="book"><h2>🎫 預約與訂位攻略</h2>
+<p style="margin:0 0 8px">租車自駕的行程，卡關多半不是景點，而是「沒訂到、沒帶到、時間算太緊」。下面依優先順序列出。</p>
+<h3>必須先搞定</h3>
+<div class="tk"><b class="d">出發前</b><b>租車 Platinum Rent-A-Car</b><br>取車要帶：護照、台灣駕照正本、駕照日文譯本（監理站或公路局可辦）。11/21 早上 10:00 取車，11/24 17:15 前還車。</div>
+<div class="tk"><b class="d">已訂</b><b>11/20 晚餐 お肉の一心 20:00</b><br>航班 19:10 落地，通關加計程車很趕；若延誤，打 098-866-0736 告知。</div>
+<div class="tk"><b class="d">出發前</b><b>古宇利 One Suite THE TERRACE</b><br>停車資訊各平台不一，請先向飯店確認；最晚入住 21:00。</div>
+<div class="tk"><b class="d">出發前</b><b>oile 預計抵達時間</b><br>11/23 預計 21:00 入住（15:00 起可入住），先通知飯店晚到。</div>
+<h3>建議預約</h3>
+<ol>
+<li><b>美麗海水族館</b>：建議事先買好電子票，免排購票隊伍；8:30 開館就進去，避開人潮。</li>
+<li><b>Seaside Cafe Hanon</b>：假日營業 8:00–20:00，訂位前請再確認；11/23 是日本假日，人多。</li>
+<li><b>沖縄やんばる家</b>：熱門午餐店，建議避開 12:00 尖峰，提早或延後到。</li>
+</ol>
+<h3>Tips</h3>
+<ol>
+<li>出發前先填 Visit Japan Web，入境會比較快。</li>
+<li>日本開車靠左，導航輸入電話號碼或 Map Code 最準；不熟路段慢慢開。</li>
+<li>11/23 假日塞車，務必 9:00 前離開今歸仁。</li>
+<li>11 月海水偏涼，以散步拍照為主；日落約 17:40，景點盡量排在下午。</li>
+<li>還車前先加滿油，保留收據。</li>
+</ol>
+<div class="note">※ 營業時間、票價與車程為概略資訊，行前請以官網與導航為準。</div></section>
+
+<section id="todo"><h2>✅ 待辦清單</h2><div class="card todo"><span id="pt">0 / 0 完成</span><div class="prog"><i id="pg"></i></div><div id="tl"></div></div></section>
+
+<section id="stay"><h2>🏨 住宿資訊</h2><div id="stays"></div></section>
+
+<section id="cost"><h2>💰 費用</h2><div class="card" id="costs"></div></section>
+<footer>🌺 祝旅途愉快 · 沖繩秋之旅 2026</footer>
+</main>
+<script>
+const D=[
+{t:"那霸",d:"11/20（五）",tag:"抵達日",items:[
+["16:50","BR 186 桃園起飛，19:10 抵達那霸",["飛機"],0,"建議 14:30 前到桃園機場；Visit Japan Web 先填好，通關更快。"],
+["19:10","通關後直接搭計程車到飯店（約 15 分鐘）",["計程車"],0,"晚餐 20:00 已訂位，不用先去飯店放行李也可以，視通關速度決定。"],
+["20:00","お肉の一心 壽喜燒／涮涮鍋",["步行","美食"],1,"晚餐已訂位；若航班延誤，致電 098-866-0736。"],
+["餐後","逛國際通，買藥妝與伴手禮",["步行"],0,"多數店家營業到 22:00 前後；最後一天還會再逛，今晚可先看價格。"]],
+note:"飯店 Almont Hotel Naha-Kenchomae 14:00 起可入住，離縣廳前站約 2 分鐘。",
+kv:[["位置","那霸市久茂地 1-5-1"],["預算","晚餐約 ¥6,000–9,000／人"]]},
+{t:"那霸 → 名護",d:"11/21（六）",tag:"轉移日",items:[
+["早上","退房，市場早午餐",["步行","美食"],0,"飯店 11:00 前退房，行李可直接放車上。"],
+["10:00","Platinum Rent-A-Car 取車",["自駕"],0,"帶護照、駕照正本與日文譯本；取車前繞車一圈拍照。"],
+["上午","波上宮",["自駕"],1,"位在海邊崖上的神社，停車位不多，停留約 30–40 分鐘。"],
+["午後","瀨長島：幸福鬆餅",["自駕","美食"],1,"熱門店會排隊，先取號再逛島上商店。"],
+["下午","沿高速北上",["高速"],0,"過路費以 ETC 卡或現場收費為準。"],
+["傍晚","永旺夢樂城逛街，晚餐吃裡面的藏壽司",["自駕","美食"],0,"可用藏壽司 App 先抽號碼。"],
+["19:00","入住 KARIYUSHI LCH.RESORT，私人海灘",["自駕"],1,"11 月日落約 17:40，19:00 已天黑；想看夕陽請調整成 17:30 前到，或隔天傍晚補看。"]],
+note:"海水偏涼，主要以散步與拍照為主。飯店停車約 ¥500／晚。",kv:[]},
+{t:"美麗海 → 古宇利島",d:"11/22（日）",tag:"重頭戲",items:[
+["8:30","美麗海水族館開館就進",["自駕"],1,"先看黑潮之海大水槽再逛其他區；人潮多在中午後。"],
+["午餐","アグーとんかつの店 沖縄やんばる家",["自駕","美食"],0,"阿古豬排，避開 12:00 尖峰。"],
+["15:00","入住 One Suite THE TERRACE",["自駕"],0,"古宇利島 9 間獨立別墅；最晚入住 21:00，停車請先確認。"],
+["傍晚","走古宇利大橋與海灘",["步行"],1,"海灘離飯店步行約 10 分鐘；日落約 17:40，建議 16:45 出門。"],
+["晚上","房間內享用晚餐",["美食"],0,"島上晚上選擇少，建議先買好食物與飲料。"]],
+note:"11/22 是重頭戲，早起、早睡；開車離開古宇利前先把隔天 9:00 出發安排好。",
+kv:[["位置","今歸仁村古宇利 281"],["提醒","最晚入住 21:00"]]},
+{t:"古宇利 → 北谷",d:"11/23（一，日本假日）",tag:"車流多",items:[
+["9:00","退房出發，直接去美國村",["自駕"],1,"假日南下容易塞車，9:00 前離開今歸仁。"],
+["10:30","沿西海岸南下，午餐與逛街",["自駕","美食"],0,"美國村營業到 22:00；午餐可在商場內選。"],
+["15:30","美國村 Seaside Cafe Hanon",["步行","美食"],0,"假日營業 8:00–20:00，訂位前請再確認。"],
+["晚上","前往 PARCO CITY，晚餐 Soup Stock Tokyo 浦添パルコシティ店",["自駕","美食"],0,"湯品輕食，適合一整天吃很多之後。"],
+["21:00","入住 oile",["自駕"],0,"15:00 起可入住，晚到請先通知飯店。"]],
+note:"11/23 是假日，當天日落約 17:40。",kv:[]},
+{t:"北谷 → 返程",d:"11/24（二）",tag:"返程日",items:[
+["退房前","借免費腳踏車，走 Araha 海灘",["單車"],0,"10:30 出發；海風大，帽子與外套備著。"],
+["11:15","San-A Naha Main Place",["自駕"],0,"買伴手禮、零食與超市商品。"],
+["13:15","第一牧志市場、國際通小店；吃花商豆腐",["自駕","步行","美食"],1,"行李多的話，先把戰利品放車上。"],
+["16:00","先加滿油",["自駕"],0,"保留加油收據，還車時可能要確認。"],
+["17:15","Platinum 還車前到達",["自駕"],0,"還車與接駁約需 30–45 分鐘。"],
+["20:10","BR 185 那霸起飛，20:55 抵達桃園",["飛機"],0,"建議 18:00 前到機場辦理報到。"]],
+note:"回程日的底線：17:15 前還車。",kv:[]}];
+const FL=[[["桃園機場","飛機"],["那霸機場","計程車"],["Almont 飯店","步行"],["お肉の一心 晚餐","步行"],["國際通"]],
+[["退房","步行"],["市場早午餐","自駕"],["Platinum 取車","自駕"],["波上宮","自駕"],["瀨長島 鬆餅","高速"],["永旺夢樂城 藏壽司","自駕"],["KARIYUSHI 入住"]],
+[["KARIYUSHI","自駕"],["美麗海水族館","自駕"],["やんばる家 午餐","自駕"],["One Suite 入住","步行"],["古宇利大橋"]],
+[["One Suite","自駕"],["美國村","自駕"],["西海岸 午餐","自駕"],["Cafe Hanon","自駕"],["PARCO CITY 晚餐","自駕"],["oile 入住"]],
+[["oile 退房","單車"],["Araha 海灘","自駕"],["San-A","自駕"],["牧志市場","自駕"],["加油＋還車","飛機"],["那霸機場 20:10"]]];
+const $=s=>document.querySelector(s),tabs=$("#tabs"),day=$("#day"),C=["var(--co)","var(--ye)","var(--wa)","var(--gr)"];
+function show(i,a){
+[...tabs.children].forEach((b,k)=>b.setAttribute("aria-selected",k==i));
+const x=D[i];
+day.innerHTML=`<div class="dayhead"><h3>DAY ${i+1} · ${x.t}</h3><span class="badge" style="background:var(--ye)">${x.tag}</span></div><div>${x.d}</div><ul class="tl">${x.items.map(r=>`<li class="${r[3]?"must":""}"><span class="time">${r[0]}</span>${r[2].map(g=>`<span class="tag t-${g}">${g}</span>`).join("")}${r[1]}${r[3]?'<span class="must-b">必去</span>':""}<span class="tip">💡 ${r[4]}</span></li>`).join("")}</ul><div class="note">📌 ${x.note}</div>${x.kv.map(k=>`<div class="kv"><b>${k[0]}</b>${k[1]}</div>`).join("")}<h4 class="fh">🧭 流程圖</h4><div class="flow">${FL[i].map((n,k)=>`<div class="fn" style="background:${C[k%4]}">${n[0]}</div>${n[1]?`<div class="fa">↓ <span class="tag t-${n[1]}">${n[1]}</span></div>`:""}`).join("")}</div>`;
+if(a){day.classList.remove("pop");void day.offsetWidth;day.classList.add("pop")}}
+D.forEach((x,i)=>{const b=document.createElement("button");b.className="tab";b.role="tab";b.innerHTML=`<b>D${i+1}</b>${x.d.slice(0,5)}<br>${x.t.split(" ")[0]}`;b.onclick=()=>show(i,1);tabs.appendChild(b)});
+show(0,0);
+const T=["護照效期確認","租車預約確認＋駕照日文譯本","11/20 晚餐 20:00 已訂位","Visit Japan Web 填寫","美麗海水族館電子票","Hanon 假日營業時間／訂位","古宇利 One Suite：確認停車與入住","oile：通知預計 21:00 入住","網路 eSIM／漫遊","行動電源、轉接頭","藥妝購物清單","還車前加滿油"];
+let st={};try{st=JSON.parse(localStorage.getItem("oki2-todo")||"{}")}catch(e){}
+function pg(){const c=Object.values(st).filter(Boolean).length;$("#pg").style.width=c/T.length*100+"%";$("#pt").textContent=c+" / "+T.length+" 完成"}
+$("#tl").innerHTML=T.map((t,i)=>`<label><input type="checkbox" data-i="${i}" ${st[i]?"checked":""}><span>${t}</span></label>`).join("");
+$("#tl").onchange=e=>{st[e.target.dataset.i]=e.target.checked;try{localStorage.setItem("oki2-todo",JSON.stringify(st))}catch(_){};pg()};pg();
+const S=[["Almont Hotel Naha-Kenchomae","11/20 14:00 – 11/21 11:00","3,133"],["OKINAWA KARIYUSHI LCH.RESORT on The Beach","11/21 15:00 – 11/22 11:00","2,654"],["One Suite THE TERRACE","11/22 15:00 – 11/23 11:00","7,747"],["oile by Zayra Resorts","11/23 15:00 – 11/24 11:00","3,388"]];
+$("#stays").innerHTML=S.map((s,i)=>`<div class="card"><span class="n" style="background:${C[i]}">${i+1}</span><b>${s[0]}</b><div class="kv"><b>入住／退房</b>${s[1]}</div><div class="kv"><b style="background:var(--ye)">費用</b>NT$ ${s[2]}</div><a class="map" href="https://maps.google.com/?q=${encodeURIComponent(s[0])}" target="_blank" rel="noopener">📍 Google 地圖</a></div>`).join("");
+$("#costs").innerHTML=[["✈️ 機票（兩人來回）","21,937"],...S.map(s=>["🏨 "+s[0].split(" on ")[0].replace(" by Zayra Resorts",""),s[2]])].map(r=>`<div class="fr"><span>${r[0]}</span><b>${r[1]}</b></div>`).join("")+`<div class="fr" style="border-top:3px dashed var(--ink);margin-top:8px;padding-top:10px;font-size:20px"><span>合計</span><b>NT$ 38,859</b></div><div style="text-align:right;font-size:16px">平均每人約 NT$ 19,430</div><small>住宿合計 16,922；不含租車、餐飲與交通雜支。價格依你提供的數字，以台幣顯示。</small>`;
+function tick(){const go=new Date("2026-11-20T16:50:00+08:00"),back=new Date("2026-11-24T20:55:00+08:00"),now=new Date(),cd=$("#cd"),m=$("#cdmsg");
+if(now<go){let s=Math.floor((go-now)/1e3);cd.innerHTML=[[Math.floor(s/86400),"天"],[Math.floor(s%86400/3600),"時"],[Math.floor(s%3600/60),"分"],[s%60,"秒"]].map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join("");m.textContent="距離出發 ✈️"}
+else if(now<back){cd.innerHTML="";m.textContent="🌺 旅行進行中，玩得開心！"}
+else{cd.innerHTML=`<div style="flex:none;padding:4px 18px"><b>${Math.floor((now-back)/864e5)}</b><span>天前</span></div><div style="flex:3;display:flex;align-items:center;justify-content:center">平安回家 🏠</div>`;m.textContent="這趟旅程已完成，把回憶好好收藏起來吧。"}}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
